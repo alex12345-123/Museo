@@ -7,7 +7,7 @@ public class Main {
         Sala sala = new Sala();
 
         final int TOTAL_ENTRADAS = 10;
-        final int TOTAL_SALIDAS = 14;
+        final int TOTAL_SALIDAS = 15;
         for (int i = 0; i < TOTAL_ENTRADAS; i++) {
             new Thread(new Entrada(sala)).start();
         }
